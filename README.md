@@ -264,7 +264,7 @@ Predictions should support staff judgment. Replenishment decisions should also c
 | Member | Main contributions |
 | --- | --- |
 | Diksha Pal | Noon and historical features, chronological data preparation, Logistic Regression, and naive benchmark |
-| Kalash Singh | Gradient Boosting, hyperparameter and threshold tuning, model comparison, and risk ranking |
+| Kalash Singh | data cleaning and preprocessing, Gradient Boosting, hyperparameter and threshold tuning, model comparison, and risk ranking |
 | Durga Sreelaasya Vemula | EDA and validation support, results visualizations, prediction examples, risk-ranking visualization, interpretation, and conclusions |
 
 Data cleaning, exploratory analysis, and final review involved shared team effort.
