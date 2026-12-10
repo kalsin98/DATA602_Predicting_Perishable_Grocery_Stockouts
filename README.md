@@ -1,7 +1,7 @@
 # Predicting Perishable Grocery Stockouts
 ## An Early-Warning System for Proactive Inventory Replenishment
 
-**Course:** DATA602 — Principles of Data Science  
+**Course:** DATA602 : Principles of Data Science  
 **University:** University of Maryland  
 **Group Members:** Kalash Singh, Diksha Pal, and Durga Sreelaasya Vemula
 
